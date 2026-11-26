@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  DEAD WAX — visit · come to the hammer
+
+  the poster ... the "i hate everything about you" ref: huge warped
+                 type stacked over a photo of the mill, with cream
+                 starbursts behind it. the type stretches to fill.
+  the clock .... a real countdown to the next tuesday, 6pm, sheffield
+                 time, and whether we're open right now
+  the visit .... address, hours (today lit up), how to get here, what
+                 to bring, the rules, a map of kelham island
+  the shards ... after the hammer, everyone takes a piece home
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>visit — DEAD WAX · vinyl pressing plant, sheffield</title>
+<meta name="description" content="visit dead wax in kelham island, sheffield. open tuesday to saturday. every tuesday at 6pm we break a mother with a hammer: free, standing only, bring earplugs.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Rubik+Dirt&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/visit.css">
+</head>
+<body class="visit-page">
+
+  <header class="top">
+    <a class="top-logo" href="index.html" aria-label="dead wax, home" data-cursor="home"><svg><use href="#mark"/></svg><span>DEAD WAX</span></a>
+    <nav class="top-nav" aria-label="pages">
+      <a href="runs.html" data-cursor="the runs"><i>01</i>runs</a>
+      <a href="press.html" data-cursor="book a run"><i>02</i>press a run</a>
+      <a href="plant.html" data-cursor="the plant"><i>03</i>the plant</a>
+      <a href="visit.html" data-cursor="come by"><i>04</i>visit</a>
+    </nav>
+    <div class="top-right">
+      <button class="snd" type="button" data-cursor="sound" aria-pressed="false"><i></i><i></i><i></i><i></i><span>sound off</span></button>
+      <a class="top-book" href="press.html" data-cursor="book">book a run <em><b class="js-left">38</b> left</em></a>
+      <button class="top-burger" type="button" aria-label="menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="currentColor"/><circle cx="20" cy="20" r="13" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="6.5" fill="var(--mark-label, #8e2b22)"/><circle cx="20" cy="20" r="1.4" fill="var(--mark-hole, #ece7dd)"/></symbol>
+    <symbol id="burst" viewBox="0 0 200 200"><polygon points="100,0 116,62 176,24 138,84 200,100 138,116 176,176 116,138 100,200 84,138 24,176 62,116 0,100 62,84 24,24 84,62"/></symbol>
+  </svg>
+
+  <main>
+    <!-- ═══════════ THE POSTER ═══════════ -->
+    <section class="poster" data-dark>
+      <div class="pst-img"><img src="img/VISIT/cornish-place.jpg" alt="cornish place works, a brick mill in kelham island, sheffield"></div>
+      <svg class="burst b1"><use href="#burst"/></svg>
+      <svg class="burst b2"><use href="#burst"/></svg>
+      <svg class="burst b3"><use href="#burst"/></svg>
+      <svg class="burst b4"><use href="#burst"/></svg>
+      <h1 class="pst-type js-fit" aria-label="the hammer, every tuesday, 6pm">
+        <span class="ast">*</span>
+        <span class="ln l1">THE HAMMER</span>
+        <span class="ln l2">EVERY</span>
+        <span class="ln l3">TUES-</span>
+        <span class="ln l4">DAY</span>
+        <span class="ln l5">6PM</span>
+      </h1>
+      <p class="pst-foot l"><b class="js-next-date">tue 1 dec</b><span>the next mother breaks</span></p>
+      <p class="pst-foot r"><b>kelham island</b><span>sheffield s3 · free · standing only</span></p>
+    </section>
+
+    <!-- ═══════════ THE CLOCK ═══════════ -->
+    <section class="clock">
+      <p class="kick">until the hammer · sheffield time</p>
+      <div class="ck-num js-count" aria-live="off"><span><b>00</b><i>days</i></span><span><b>00</b><i>hours</i></span><span><b>00</b><i>min</i></span><span><b>00</b><i>sec</i></span></div>
+      <div class="ck-row">
+        <div class="ck-next">
+          <img src="img/covers/evanescence-2011.jpg" alt="evanescence, evanescence">
+          <div><small>on the anvil</small><b>run 037 · evanescence</b><span>smoke violet wax · <em class="js-pressed">61</em>/100 pressed</span></div>
+        </div>
+        <button type="button" class="ck-rsvp js-rsvp" data-cursor="i'll come"><b class="js-rsvp-t">i'll be there</b><span><em class="js-rsvp-n">41</em> coming</span></button>
+        <p class="ck-open js-open"><i></i><span>…</span></p>
+      </div>
+    </section>
+
+    <!-- ═══════════ THE VISIT ═══════════ -->
+    <section class="info">
+      <div class="in-col">
+        <article class="in-b big">
+          <small>where</small>
+          <h2>unit 4, cotton mill walk<br>kelham island<br>sheffield s3</h2>
+          <p>the old mills by the river don. look for the chimney, then the sound.</p>
+        </article>
+        <article class="in-b">
+          <small>open</small>
+          <ul class="hours js-hours">
+            <li data-d="1"><span>monday</span><span>closed (we press)</span></li>
+            <li data-d="2"><span>tuesday</span><span>10 — 6 · the hammer at 6</span></li>
+            <li data-d="3"><span>wednesday</span><span>10 — 6</span></li>
+            <li data-d="4"><span>thursday</span><span>10 — 6</span></li>
+            <li data-d="5"><span>friday</span><span>10 — 6</span></li>
+            <li data-d="6"><span>saturday</span><span>10 — 4</span></li>
+            <li data-d="0"><span>sunday</span><span>closed (we sleep)</span></li>
+          </ul>
+        </article>
+        <article class="in-b">
+          <small>getting here</small>
+          <dl class="how">
+            <dt>tram</dt><dd>shalesmoor stop, then five minutes downhill</dd>
+            <dt>train</dt><dd>sheffield station, twenty-five minutes on foot, or the tram</dd>
+            <dt>car</dt><dd>don't. there's nowhere to put it.</dd>
+            <dt>bike</dt><dd>rails by the door, under the chimney</dd>
+          </dl>
+        </article>
+      </div>
+      <div class="in-col">
+        <figure class="in-map">
+          <iframe title="map of kelham island, sheffield" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-1.4790%2C53.3870%2C-1.4620%2C53.3940&amp;layer=mapnik&amp;marker=53.39055%2C-1.47065"></iframe>
+          <figcaption>kelham island, between the river don and the tram</figcaption>
+        </figure>
+        <article class="in-b">
+          <small>bring</small>
+          <ul class="bring">
+            <li>earplugs (or buy a pair at the door for 50p)</li>
+            <li>a record bag, in case you leave with a test press</li>
+            <li>a pocket for your shard</li>
+          </ul>
+        </article>
+        <article class="in-b rules">
+          <small>house rules</small>
+          <ol>
+            <li>no flash during the hammer.</li>
+            <li>you can keep a shard. you can't keep the cat.</li>
+            <li>don't ask for copy 101.</li>
+            <li>step-free ground floor, the press room is up eight steps. ask, we'll bring the records down.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════ THE SHARDS ═══════════ -->
+    <section class="shards" data-dark>
+      <div class="sh-photo"><img src="img/VISIT/kelham.jpg" alt="kelham island industrial museum: a bessemer converter and a chimney"></div>
+      <div class="sh-copy">
+        <p class="kick">after the hammer</p>
+        <h2>everyone takes<br>a piece home.</h2>
+        <p>the mother is nickel, thin as a fingernail. it breaks into maybe forty pieces. they're on the table by the door, still warm from the lights. take one.</p>
+        <p class="sh-count js-shard-n">you have 0 shards</p>
+      </div>
+      <div class="sh-table js-shards" aria-label="shards of a broken mother"></div>
+    </section>
+  </main>
+
+  <footer class="ft" data-dark>
+    <div class="ft-top">
+      <div><b>visit</b><p>unit 4, cotton mill walk<br>kelham island, sheffield s3<br>tue — sat, 10 — 6</p></div>
+      <div><b>the hammer</b><p>tuesdays, 6pm<br>free, standing only<br>earplugs at the door</p></div>
+      <div><b>pages</b><p><a href="index.html">home</a><br><a href="runs.html">runs</a><br><a href="press.html">press a run</a><br><a href="plant.html">the plant</a></p></div>
+      <form class="ft-news js-news" autocomplete="off"><b>get told before a run</b><div><input type="email" placeholder="your@email" aria-label="email"><button type="submit" data-cursor="ok">→</button></div></form>
+    </div>
+    <p class="ft-big"><span>DEAD</span><span>WAX</span></p>
+    <div class="ft-bot">
+      <span>© 2026 dead wax pressing ltd · no reissues</span>
+      <span class="ft-sign">ghostly.grl <i>♥</i></span>
+      <span>a concept, not a real plant · map © openstreetmap</span>
+    </div>
+  </footer>
+
+  <div class="cur" aria-hidden="true"><svg class="cur-disc" viewBox="0 0 40 40"><use href="#mark"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">dead wax</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/visit.js"></script>
+</body>
+</html>
+<!--
+            _______________
+          /  ___________  \
+         /  /  _______  \  \        DEAD WAX · visit
+        |  |  /  ___  \  |  |       tuesdays, 6pm.
+        |  |  | ( o ) |  |  |       bring earplugs,
+        |  |  \_______/  |  |       not flowers.
+         \  \___________/  /
+          \_______________/                    /\_/\
+                                              ( o.o )  the cat is at the
+                                               > ^ <   door. it will not
+                                              (")_(")  check your ticket.
+
+   ┌─┐┬ ┬┌─┐┌─┐┌┬┐┬ ┬ ┬  ┌─┐┬─┐┬
+   │ ┬├─┤│ │└─┐ │ │ └┬┘  │ ┬├┬┘│
+   └─┘┴ ┴└─┘└─┘ ┴ ┴─┘┴ o └─┘┴└─┴─┘ ♥
+
+   DEAD WAX · there will never be a copy 101.
+-->

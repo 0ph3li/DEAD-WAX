@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  DEAD WAX — runs · every record we pressed, one hundred at a time
+
+  overview ... the runs as glass sheets in a long diagonal stack
+               (unveil ref): scroll and the front one flies past you
+  index ...... the same runs as a quiet table, cover follows the mouse
+  a run ...... one record alone on a grey card like a jewel (diamond
+               ref), pressed in its own colour of wax. three views:
+               the record · the tracks · the hundred copies (and
+               where each of them lives now)
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>runs — DEAD WAX · vinyl pressing plant, sheffield</title>
+<meta name="description" content="every run dead wax ever pressed: fourteen records, one hundred copies each, every mother broken. see where each copy lives now.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Rubik+Dirt&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/runs.css">
+</head>
+<body class="runs-page">
+
+  <header class="top">
+    <a class="top-logo" href="index.html" aria-label="dead wax, home" data-cursor="home"><svg><use href="#mark"/></svg><span>DEAD WAX</span></a>
+    <nav class="top-nav" aria-label="pages">
+      <a href="runs.html" data-cursor="the runs"><i>01</i>runs</a>
+      <a href="press.html" data-cursor="book a run"><i>02</i>press a run</a>
+      <a href="plant.html" data-cursor="the plant"><i>03</i>the plant</a>
+      <a href="visit.html" data-cursor="come by"><i>04</i>visit</a>
+    </nav>
+    <div class="top-right">
+      <button class="snd" type="button" data-cursor="sound" aria-pressed="false"><i></i><i></i><i></i><i></i><span>sound off</span></button>
+      <a class="top-book" href="press.html" data-cursor="book">book a run <em><b class="js-left">38</b> left</em></a>
+      <button class="top-burger" type="button" aria-label="menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="currentColor"/><circle cx="20" cy="20" r="13" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="6.5" fill="var(--mark-label, #8e2b22)"/><circle cx="20" cy="20" r="1.4" fill="var(--mark-hole, #ece7dd)"/></symbol>
+  </svg>
+
+  <main>
+    <!-- ═══════════ OVERVIEW · the stack ═══════════ -->
+    <section class="stack js-stack" aria-label="the runs, as a stack">
+      <div class="st-sticky">
+        <div class="st-head">
+          <h1>RUNS<sup class="js-count">14</sup></h1>
+          <p>fourteen records, one hundred copies each.<br>every mother broken but one.</p>
+        </div>
+        <div class="st-stage js-stage" data-cursor="scroll"></div>
+        <div class="st-card js-card">
+          <span class="sc-run js-c-run">run 037</span>
+          <b class="js-c-album">Evanescence</b>
+          <em class="js-c-artist">Evanescence · 2011</em>
+          <span class="sc-wax"><i class="js-c-dot"></i><span class="js-c-wax">smoke violet wax</span></span>
+          <button type="button" class="sc-open js-c-open" data-cursor="open">open the run →</button>
+        </div>
+        <div class="st-meter"><i class="js-meter"></i><span class="js-meter-t">01 / 14</span></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ INDEX · the table ═══════════ -->
+    <section class="index js-index" aria-label="the runs, as a list" hidden>
+      <div class="ix-head"><span>run</span><span>record</span><span>artist</span><span>year</span><span>wax</span><span>status</span></div>
+      <ol class="ix-list js-ix"></ol>
+      <img class="ix-float js-float" alt="">
+    </section>
+  </main>
+
+  <!-- bottom-left: overview / index (unveil ref) -->
+  <div class="views" role="tablist">
+    <button type="button" class="on" data-view="overview" role="tab" aria-selected="true">OVERVIEW</button>
+    <button type="button" data-view="index" role="tab" aria-selected="false">INDEX</button>
+  </div>
+  <!-- bottom-right: the shelves -->
+  <div class="shelves js-shelves" aria-label="filter the runs"></div>
+
+  <!-- ═══════════ A RUN · the jewel card ═══════════ -->
+  <div class="run js-run" aria-hidden="true" role="dialog" aria-label="a run">
+    <div class="rn-card">
+      <header class="rn-top">
+        <b>DW</b><span class="js-r-run">RUN 037</span>
+        <nav class="rn-tabs"><button type="button" class="on" data-tab="record">RECORD</button><button type="button" data-tab="tracks">TRACKS</button><button type="button" data-tab="copies">COPIES</button></nav>
+        <button type="button" class="rn-play js-r-play" data-cursor="play" aria-label="play">▶</button>
+        <button type="button" class="rn-x js-r-x" data-cursor="close" aria-label="close">✕</button>
+      </header>
+
+      <div class="rn-body">
+        <!-- the record, alone, in its own wax -->
+        <div class="rn-pane rn-record on" data-pane="record">
+          <div class="rn-disc js-r-disc" data-cursor="spin">
+            <div class="wax"><div class="wax-label"><img class="js-r-cover" src="" alt=""></div></div>
+          </div>
+        </div>
+        <!-- the tracks -->
+        <div class="rn-pane rn-tracks" data-pane="tracks">
+          <ol class="js-r-tracks"></ol>
+        </div>
+        <!-- the hundred copies -->
+        <div class="rn-pane rn-copies" data-pane="copies">
+          <div class="cp-grid js-r-grid"></div>
+          <p class="cp-read js-r-read">hover a copy to see where it lives now.</p>
+        </div>
+      </div>
+
+      <div class="rn-name">
+        <small class="js-r-no">02</small>
+        <h2><span class="js-r-album">EVANESCENCE</span> .</h2>
+        <p class="js-r-artist">EVANESCENCE</p>
+      </div>
+      <div class="rn-dots js-r-dots"></div>
+      <div class="rn-side">
+        <p class="inv"><span class="js-r-run2">RUN 037</span><span>100 COPIES</span></p>
+        <p class="js-r-wax">SMOKE VIOLET<br>WAX</p>
+        <p class="js-r-status">PRESSING<br>NOW</p>
+      </div>
+      <button type="button" class="rn-arrow prev js-r-prev" data-cursor="previous" aria-label="previous run">←</button>
+      <button type="button" class="rn-arrow next js-r-next" data-cursor="next" aria-label="next run">→</button>
+    </div>
+  </div>
+
+  <div class="cur" aria-hidden="true"><svg class="cur-disc" viewBox="0 0 40 40"><use href="#mark"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">dead wax</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/runs.js"></script>
+</body>
+</html>
+<!--
+            _______________
+          /  ___________  \
+         /  /  _______  \  \        DEAD WAX · the runs
+        |  |  /  ___  \  |  |       fourteen records.
+        |  |  | ( o ) |  |  |       fourteen hundred copies.
+        |  |  \_______/  |  |       thirteen mothers broken.
+         \  \___________/  /
+          \_______________/                    /\_/\
+                                              ( o.o )  the cat has copy 001
+                                               > ^ <   of nothing. it sleeps
+                                              (")_(")  on all of them.
+
+   ┌─┐┬ ┬┌─┐┌─┐┌┬┐┬ ┬ ┬  ┌─┐┬─┐┬
+   │ ┬├─┤│ │└─┐ │ │ └┬┘  │ ┬├┬┘│
+   └─┘┴ ┴└─┘└─┘ ┴ ┴─┘┴ o └─┘┴└─┴─┘ ♥
+
+   DEAD WAX · there will never be a copy 101.
+-->

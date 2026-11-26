@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  DEAD WAX — the plant · how a record is made, and unmade
+
+  the table ..... the studio dogu ref: a white table with things left
+                  on it (photos, a test press, a note on lime paper)
+                  you can push around, and a pile of tilted sticker
+                  labels that take you to each step
+  the line ...... eight steps from lacquer to hammer. the photo stays
+                  pinned on the left and changes as you read. some
+                  steps you can do: hold to cut, flip the father,
+                  press one record, lift the hammer
+  the people .... who works here (and the cat)
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>the plant — DEAD WAX · vinyl pressing plant, sheffield</title>
+<meta name="description" content="how dead wax makes a record in fourteen days: lacquer, silver, father, mother, stampers, the press, the dead wax, and the hammer.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Rubik+Dirt&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/plant.css">
+</head>
+<body class="plant-page">
+
+  <header class="top">
+    <a class="top-logo" href="index.html" aria-label="dead wax, home" data-cursor="home"><svg><use href="#mark"/></svg><span>DEAD WAX</span></a>
+    <nav class="top-nav" aria-label="pages">
+      <a href="runs.html" data-cursor="the runs"><i>01</i>runs</a>
+      <a href="press.html" data-cursor="book a run"><i>02</i>press a run</a>
+      <a href="plant.html" data-cursor="the plant"><i>03</i>the plant</a>
+      <a href="visit.html" data-cursor="come by"><i>04</i>visit</a>
+    </nav>
+    <div class="top-right">
+      <button class="snd" type="button" data-cursor="sound" aria-pressed="false"><i></i><i></i><i></i><i></i><span>sound off</span></button>
+      <a class="top-book" href="press.html" data-cursor="book">book a run <em><b class="js-left">38</b> left</em></a>
+      <button class="top-burger" type="button" aria-label="menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="currentColor"/><circle cx="20" cy="20" r="13" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="6.5" fill="var(--mark-label, #8e2b22)"/><circle cx="20" cy="20" r="1.4" fill="var(--mark-hole, #ece7dd)"/></symbol>
+  </svg>
+
+  <main>
+    <!-- ═══════════ THE TABLE · studio dogu ref ═══════════ -->
+    <section class="tb js-table">
+      <nav class="stickers" aria-label="the steps">
+        <a href="#s1" style="--r:-4deg;--x:0px">01 LACQUER</a>
+        <a href="#s2" style="--r:6deg;--x:18px">02 SILVER BATH</a>
+        <a href="#s3" style="--r:-7deg;--x:30px">03 THE FATHER</a>
+        <a href="#s4" style="--r:9deg;--x:6px">04 THE MOTHER</a>
+        <a href="#s5" style="--r:-3deg;--x:24px">05 STAMPERS (2)</a>
+        <a href="#s6" style="--r:12deg;--x:12px">06 THE PRESS</a>
+        <a href="#s7" style="--r:-9deg;--x:34px">07 DEAD WAX</a>
+        <a href="#s8" style="--r:5deg;--x:8px">08 THE HAMMER</a>
+      </nav>
+
+      <h1 class="tb-title" aria-label="the plant!"><span class="a">t</span><span class="b">h</span><span class="c">e</span> <span class="d">p</span><span class="e">l</span><span class="f">A</span><span class="g">n</span><span class="h">t</span><span class="i">!</span></h1>
+      <p class="tb-sub">fourteen days, eight steps, one hammer. push things around the table.</p>
+
+      <div class="obj note lime" style="--x:21%;--y:31%;--r:-5deg" data-cursor="drag"><p>test press #1, side b:<br>too quiet. again.<br>— mara</p><small>DW-038 · 14 nov</small></div>
+      <figure class="obj frame" style="--x:13%;--y:54%;--r:2deg" data-cursor="drag"><img src="img/PLANT/lacquer.jpg" alt="a record cutting lathe" draggable="false"></figure>
+      <figure class="obj pic" style="--x:84%;--y:22%;--r:4deg" data-cursor="drag"><img src="img/PLANT/plating.jpg" alt="an old electroplating room" draggable="false"></figure>
+      <div class="obj note grey" style="--x:74%;--y:40%;--r:-3deg" data-cursor="drag"><p>the mother breaks on tuesday.<br>bring earplugs, not flowers.</p></div>
+      <div class="obj rec" style="--x:55%;--y:64%;--r:0deg" data-cursor="drag"><div class="vinyl"><div class="vinyl-label"><img src="img/covers/once.jpg" alt="" draggable="false"></div></div><small>test press, ice blue</small></div>
+      <figure class="obj pic sm" style="--x:30%;--y:76%;--r:-8deg" data-cursor="drag"><img src="img/PLANT/dead-wax.jpg" alt="a matrix number etched in the dead wax" draggable="false"></figure>
+      <figure class="obj pic sm" style="--x:72%;--y:76%;--r:7deg" data-cursor="drag"><img src="img/PLANT/groove.jpg" alt="a record groove under a microscope" draggable="false"></figure>
+      <div class="obj tag" style="--x:91%;--y:58%;--r:-14deg" data-cursor="drag">150 t</div>
+      <a class="tb-down" href="#line" data-cursor="start"><span>↓</span></a>
+    </section>
+
+    <!-- ═══════════ THE LINE · eight steps ═══════════ -->
+    <section class="line" id="line">
+      <div class="ln-pin">
+        <div class="ln-frame">
+          <img class="ln-img on" data-step="1" src="img/PLANT/lacquer.jpg" alt="a neumann record cutting lathe">
+          <img class="ln-img" data-step="2" src="img/HOME/etching.jpg" alt="light on the grooves of a record">
+          <img class="ln-img" data-step="3" src="img/PLANT/groove.jpg" alt="a groove under a microscope">
+          <img class="ln-img" data-step="4" src="img/PLANT/plating.jpg" alt="an electroplating room for wax discs">
+          <img class="ln-img" data-step="5" src="img/PLANT/plating.jpg" alt="an electroplating room for wax discs">
+          <img class="ln-img" data-step="6" src="img/PLANT/press.jpg" alt="a record press">
+          <img class="ln-img" data-step="7" src="img/PLANT/dead-wax.jpg" alt="a matrix number in the dead wax">
+          <img class="ln-img" data-step="8" src="img/PLANT/hammer.jpg" alt="a steam hammer">
+          <span class="ln-no js-ln-no">01</span>
+          <span class="ln-day js-ln-day">day 01</span>
+        </div>
+      </div>
+      <div class="ln-steps">
+        <article class="st" id="s1" data-step="1" data-day="day 01">
+          <p class="st-k">01 · the lacquer</p>
+          <h2>one take.</h2>
+          <p>a soft aluminium disc coated in black lacquer. the lathe cuts your music into it in real time, from the first second to the last. if anything skips, we throw it away and start again. no edits, no undo.</p>
+          <div class="cut js-cut">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" class="cut-disc"/><path class="cut-path js-cut-path"/><circle cx="100" cy="100" r="30" class="cut-lbl"/></svg>
+            <button type="button" class="hold js-cut-btn" data-cursor="hold"><b>hold to cut</b><span class="js-cut-t">side a · 0:00</span></button>
+          </div>
+        </article>
+        <article class="st" id="s2" data-step="2" data-day="day 02">
+          <p class="st-k">02 · the silver bath</p>
+          <h2>make it shine.</h2>
+          <p>lacquer can't carry a current, so we spray it with a film of silver a few molecules thick. under the microscope the groove looks like a canyon at night.</p>
+        </article>
+        <article class="st" id="s3" data-step="3" data-day="day 03">
+          <p class="st-k">03 · the father</p>
+          <h2>inside out.</h2>
+          <p>the silvered lacquer hangs in a nickel bath for hours. the nickel that grows on it is peeled away: the father, a negative, ridges where the grooves were. the lacquer doesn't survive this. that's fine. it did its job.</p>
+          <div class="flip js-flip" data-cursor="flip it">
+            <svg viewBox="0 0 400 90" aria-hidden="true"><path class="fl-line js-fl" d=""/></svg>
+            <button type="button" class="hold js-flip-btn"><b>flip it</b><span class="js-flip-t">lacquer: grooves</span></button>
+          </div>
+        </article>
+        <article class="st" id="s4" data-step="4" data-day="day 04">
+          <p class="st-k">04 · the mother</p>
+          <h2>the only one.</h2>
+          <p>from the father we grow a positive again: the mother. you could play her, if you dared. she's the only thing in the world that can make more stampers. that's exactly why, in ten days, we'll break her.</p>
+        </article>
+        <article class="st" id="s5" data-step="5" data-day="day 05">
+          <p class="st-k">05 · stampers</p>
+          <h2>two of them.</h2>
+          <p>from the mother, two stampers: side a and side b. thin, sharp, mirror-bright. they get punched, shaped and bolted into the press. everything until now was jewellery. now it's a factory.</p>
+        </article>
+        <article class="st" id="s6" data-step="6" data-day="day 12">
+          <p class="st-k">06 · the press</p>
+          <h2>twenty-eight seconds.</h2>
+          <p>a puck of pvc, 180 grams, coloured with your wax, the labels on either side. steam to 160°, 150 tonnes from above, cold water, a blade around the edge. a record. then again, ninety-nine times.</p>
+          <div class="pressone js-press">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" class="po-bg"/><circle cx="60" cy="60" r="54" class="po-fg js-po" pathLength="1"/></svg>
+            <button type="button" class="hold js-press-btn" data-cursor="press"><b>press one</b><span class="js-press-t">0 pressed by you</span></button>
+          </div>
+        </article>
+        <article class="st" id="s7" data-step="7" data-day="day 13">
+          <p class="st-k">07 · the dead wax</p>
+          <h2>by hand.</h2>
+          <p>between the last song and the label there's a smooth ring of nothing. we etch the run, the side and the copy number into it with a steel pen, one record at a time. it's how you'll know yours is yours.</p>
+          <p class="etched js-etched">DW-037-A · 62/100</p>
+          <a class="st-link" href="index.html#etch" data-cursor="etch">etch yours on the home →</a>
+        </article>
+        <article class="st" id="s8" data-step="8" data-day="day 14">
+          <p class="st-k">08 · the hammer</p>
+          <h2>no copy 101.</h2>
+          <p>copy 100 comes off the press on monday. on tuesday at 6pm the mother goes on the anvil in front of whoever came, and one of us swings. you can keep a shard. we keep the silence after.</p>
+          <div class="ham js-ham">
+            <button type="button" class="hold js-ham-btn" data-cursor="hold, then let go"><b>hold to lift the hammer</b><span class="js-ham-t">mothers broken: 13</span></button>
+            <div class="ham-bar"><i class="js-ham-bar"></i></div>
+          </div>
+          <a class="st-link" href="visit.html" data-cursor="come by">come to the next one →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════ NUMBERS ═══════════ -->
+    <section class="nums" data-dark>
+      <div><b data-n="150">0</b><span>tonnes</span></div>
+      <div><b data-n="180">0</b><span>grams</span></div>
+      <div><b data-n="28">0</b><span>seconds</span></div>
+      <div><b data-n="100">0</b><span>copies</span></div>
+      <div><b data-n="1">0</b><span>hammer</span></div>
+    </section>
+
+    <!-- ═══════════ WHO'S HERE ═══════════ -->
+    <section class="ppl">
+      <h2>who's here<span>(three of us, one of them a cat)</span></h2>
+      <div class="ppl-row">
+        <article class="obj card" style="--r:-4deg" data-cursor="drag"><small>the cutter</small><b>mara</b><p>cuts every lacquer in one take. hears in 33⅓. has never once said "that's good enough".</p></article>
+        <article class="obj card lime" style="--r:3deg" data-cursor="drag"><small>the presser</small><b>tom</b><p>runs the press, swings the hammer. has never been late to a tuesday. owns eleven pairs of earplugs.</p></article>
+        <article class="obj card grey" style="--r:-2deg" data-cursor="drag"><small>the cat</small><b>vinyl</b><p>sleeps on the warm press. signs every job sheet with a paw. is not, and will never be, for sale.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft" data-dark>
+    <div class="ft-top">
+      <div><b>visit</b><p>unit 4, cotton mill walk<br>kelham island, sheffield s3<br>tue — sat, 10 — 6</p></div>
+      <div><b>the hammer</b><p>tuesdays, 6pm<br>free, standing only<br>earplugs at the door</p></div>
+      <div><b>pages</b><p><a href="index.html">home</a><br><a href="runs.html">runs</a><br><a href="press.html">press a run</a><br><a href="visit.html">visit</a></p></div>
+      <form class="ft-news js-news" autocomplete="off"><b>get told before a run</b><div><input type="email" placeholder="your@email" aria-label="email"><button type="submit" data-cursor="ok">→</button></div></form>
+    </div>
+    <p class="ft-big"><span>DEAD</span><span>WAX</span></p>
+    <div class="ft-bot">
+      <span>© 2026 dead wax pressing ltd · no reissues</span>
+      <span class="ft-sign">ghostly.grl <i>♥</i></span>
+      <span>a concept, not a real plant · photos: wikimedia commons</span>
+    </div>
+  </footer>
+
+  <div class="cur" aria-hidden="true"><svg class="cur-disc" viewBox="0 0 40 40"><use href="#mark"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">dead wax</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/plant.js"></script>
+</body>
+</html>
+<!--
+            _______________
+          /  ___________  \
+         /  /  _______  \  \        DEAD WAX · the plant
+        |  |  /  ___  \  |  |       lacquer, silver, father,
+        |  |  | ( o ) |  |  |       mother, stampers, press,
+        |  |  \_______/  |  |       dead wax, hammer.
+         \  \___________/  /
+          \_______________/                    /\_/\
+                                              ( =.= )  step nine:
+                                               > ^ <   the cat sleeps
+                                              (")_(")  on the press.
+
+   ┌─┐┬ ┬┌─┐┌─┐┌┬┐┬ ┬ ┬  ┌─┐┬─┐┬
+   │ ┬├─┤│ │└─┐ │ │ └┬┘  │ ┬├┬┘│
+   └─┘┴ ┴└─┘└─┘ ┴ ┴─┘┴ o └─┘┴└─┴─┘ ♥
+
+   DEAD WAX · there will never be a copy 101.
+-->

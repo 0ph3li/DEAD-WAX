@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  DEAD WAX — a vinyl pressing plant · kelham island, sheffield
+  home · v1 "one hundred"
+
+  we press one hundred copies of a record, then we break the mother
+  (the metal plate every copy is born from) with a hammer, on a
+  tuesday, in front of whoever wants to come. there is never a 101.
+  the dead wax is the smooth ring near the label: we etch your copy
+  number in it, by hand.
+
+  screens follow the refs one by one:
+  loader ......... blurred title credits (the stranger)
+  hero ........... vinyl shop (record hanging off the top, split title)
+  now pressing ... tame impala player (half record + tracklist)
+  the runs ....... a24 discs (tilted picture discs + info block)
+  the press ...... a24 trailer band (photo + split words)
+  the mother ..... marty supreme (stickers on duotone + halftone sun)
+  the shelf ...... cover flow (playlists in 3d)
+  your run ....... LOST schedule (stepped list over a photo)
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEAD WAX — vinyl pressing plant · sheffield</title>
+<meta name="description" content="dead wax is a small vinyl pressing plant in kelham island, sheffield. one hundred copies of a record, numbered by hand in the dead wax, then we break the mother. rock, goth, punk, metal.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Rubik+Dirt&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home is-loading">
+
+  <!-- ═══════════ LOADER · blurred credits, then the name comes into focus ═══════════ -->
+  <div class="ld" aria-hidden="true">
+    <div class="ld-row r1"><div class="ld-p d"><b>D</b></div></div>
+    <div class="ld-row r2">
+      <div class="ld-p l"><b>E</b><small>pressed by hand</small></div>
+      <div class="ld-p"><b>A</b><small>kelham island<br>sheffield</small></div>
+    </div>
+    <div class="ld-row r3"><div class="ld-p l"><b>D</b><span>one hundred copies</span></div></div>
+    <div class="ld-row r4"><div class="ld-p"><b>W</b><span>then we break the mother</span></div></div>
+    <div class="ld-row r5">
+      <div class="ld-p"><b>A</b><small>run no.<br>037</small></div>
+      <div class="ld-p l"><b>X</b><small>side a<br>33⅓ rpm</small></div>
+    </div>
+    <div class="ld-name"><span>DEAD</span> <span>WAX</span></div>
+    <div class="ld-count"><i>000</i>/100</div>
+  </div>
+
+  <!-- ═══════════ TOP · two little columns like the shop ref ═══════════ -->
+  <header class="top">
+    <a class="top-logo" href="index.html" aria-label="dead wax, home" data-cursor="home"><svg><use href="#mark"/></svg><span>DEAD WAX</span></a>
+    <nav class="top-nav" aria-label="pages">
+      <a href="runs.html" data-cursor="the runs"><i>01</i>runs</a>
+      <a href="press.html" data-cursor="book a run"><i>02</i>press a run</a>
+      <a href="plant.html" data-cursor="the plant"><i>03</i>the plant</a>
+      <a href="visit.html" data-cursor="come by"><i>04</i>visit</a>
+    </nav>
+    <div class="top-right">
+      <button class="snd" type="button" data-cursor="sound" aria-pressed="false"><i></i><i></i><i></i><i></i><span>sound off</span></button>
+      <a class="top-book" href="press.html" data-cursor="book">book a run <em><b class="js-left">38</b> left</em></a>
+      <button class="top-burger" type="button" aria-label="menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="currentColor"/><circle cx="20" cy="20" r="13" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--mark-groove, #fff)" stroke-opacity=".18"/><circle cx="20" cy="20" r="6.5" fill="var(--mark-label, #8e2b22)"/><circle cx="20" cy="20" r="1.4" fill="var(--mark-hole, #ece7dd)"/></symbol>
+  </svg>
+
+  <main>
+
+    <!-- ═══════════ 01 · HERO · the shop ref: a cream page held up in the pressing room ═══════════ -->
+    <section class="hero" id="top" data-dark>
+      <div class="hero-room slot" data-img="HOME/hero-room.jpg" data-note="the pressing room at night: shelves of white sleeves, a lamp, warm and dim (it sits blurred behind the page)"></div>
+      <div class="hero-card">
+        <div class="hero-record js-spin" data-cursor="spin it">
+          <div class="vinyl"><div class="vinyl-label"><img src="img/covers/evanescence-2011.jpg" alt=""></div></div>
+        </div>
+        <nav class="hero-mini" aria-label="pages">
+          <a href="runs.html">runs</a><a href="plant.html">the plant</a>
+          <a href="press.html">press a run</a><a href="visit.html">visit</a>
+        </nav>
+        <div class="hero-lang">s3 / uk</div>
+        <h1 class="hero-title"><span class="ht ht-l">DEAD</span><span class="ht ht-r">WAX</span></h1>
+        <p class="hero-sub">a vinyl pressing plant<br>in sheffield</p>
+        <a class="btn btn-red mag" href="#run" data-cursor="book">book a run</a>
+        <ul class="hero-row">
+          <li class="hr-g g1">
+            <div class="hr-covers"><img src="img/covers/evanescence-2011.jpg" alt="evanescence, evanescence"></div>
+            <p>/ pressing<br>now</p>
+          </li>
+          <li class="hr-g g2">
+            <div class="hr-covers"><img src="img/covers/razorblade-romance.jpg" alt="him, razorblade romance"><img src="img/covers/comalies.jpg" alt="lacuna coil, comalies"></div>
+            <p>/ one hundred<br>copies, ever</p>
+          </li>
+          <li class="hr-g g3">
+            <div class="hr-covers"><img src="img/covers/let-go.jpg" alt="avril lavigne, let go"><img src="img/covers/once.jpg" alt="nightwish, once"><img src="img/covers/fallen.jpg" alt="evanescence, fallen"></div>
+            <p>/ mothers broken<br>since 2019</p>
+          </li>
+        </ul>
+      </div>
+      <div class="hero-foot"><span>@ghostly.grl</span><span>DEADWAX.PRESS</span></div>
+    </section>
+
+    <!-- ═══════════ 02 · NOW PRESSING · the player ref ═══════════ -->
+    <section class="np" id="now">
+      <header class="np-head"><b>DEAD WAX</b><span>now pressing</span></header>
+      <div class="np-card">
+        <div class="np-nav"><span>D/W</span><nav><a href="runs.html">runs</a><a href="press.html">press a run</a><a href="plant.html">the plant</a></nav></div>
+        <div class="np-disc">
+          <svg class="np-arc" viewBox="0 0 200 200" aria-hidden="true"><circle class="arc-bg" cx="100" cy="100" r="96"/><circle class="arc-fg" cx="100" cy="100" r="96" pathLength="1"/></svg>
+          <span class="np-dot"></span>
+          <div class="vinyl np-vinyl js-np-vinyl" data-cursor="play"><div class="vinyl-label np-label"><span class="np-bars"><i></i><i></i><i></i><i></i></span><b class="js-np-now">01.WHAT YOU WANT</b></div></div>
+          <span class="np-time"><b class="js-np-t">0:00</b> / <em>0:30</em></span>
+        </div>
+        <div class="np-info">
+          <h2 class="np-artist">EVANES<br>CENCE</h2>
+          <p class="np-genre">gothic rock, alt metal, symphonic, a piano and a storm</p>
+          <p class="np-pop">on the test press</p>
+          <ol class="np-list js-np-list"></ol>
+          <a class="np-more" href="runs.html" data-cursor="all runs">view all runs</a>
+        </div>
+      </div>
+      <footer class="np-foot"><b>RUN 037</b><span>self-titled · 2011 / pressed 2026</span></footer>
+    </section>
+
+    <!-- ═══════════ 03 · THE RUNS · the discs ref ═══════════ -->
+    <section class="runs" id="runs">
+      <div class="runs-pin">
+        <div class="runs-frame">
+          <div class="runs-info">
+            <h3 class="js-ri-title">EVANESCENCE</h3>
+            <dl>
+              <dt>artist</dt><dd class="js-ri-artist">Evanescence</dd>
+              <dt>year</dt><dd class="js-ri-year">2011</dd>
+              <dt>run</dt><dd class="js-ri-run">037 · 100 copies</dd>
+              <dt>status</dt><dd class="js-ri-status">pressing now</dd>
+            </dl>
+          </div>
+          <nav class="runs-nav"><b>D/W</b><a href="runs.html">runs<i></i></a><a href="press.html">press</a><span>index ⌄</span></nav>
+          <div class="runs-track js-runs-track"></div>
+          <div class="runs-quotes">
+            <blockquote><span>★★★★★</span><small class="js-q1s">the cutter</small><p class="js-q1">“what you want, first take.”</p></blockquote>
+            <blockquote><span>★★★★★</span><small class="js-q2s">ghostly.grl</small><p class="js-q2">“my favourite.”</p></blockquote>
+          </div>
+          <p class="runs-hint">scroll · click a disc to drop the needle · <a href="runs.html" data-cursor="all runs">all runs →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 · THE PRESS · the trailer band ═══════════ -->
+    <section class="press" id="press" data-dark>
+      <div class="press-img slot" data-img="HOME/press-room.jpg" data-note="the hydraulic press, warm 70s colour, steam, orange light, a stack of fresh records"></div>
+      <span class="press-line l1"></span><span class="press-line l2"></span>
+      <p class="press-w w1">PRESSED</p>
+      <p class="press-w w2">BY HAND</p>
+      <button class="press-btn mag" type="button" data-cursor="press">HEAR THE PRESS</button>
+      <p class="press-cap">150 tonnes · 180 grams · 28 seconds a record</p>
+    </section>
+
+    <!-- ═══════════ 05 · THE MOTHER · stickers + halftone sun ═══════════ -->
+    <section class="mother" id="mother" data-dark>
+      <div class="mo-a">
+        <div class="mo-img slot" data-img="HOME/etching.jpg" data-note="close-up: a hand etching a number into the dead wax with a steel pen, black & white"></div>
+        <p class="mo-text">dead wax (2019), founded by two cutters and a hammer, is a pressing plant in kelham island, sheffield. every record starts as a lacquer cut once, in real time. from the lacquer we grow a metal <em>mother</em>; from the mother, the stampers. we press one hundred copies, etch each number by hand in the dead wax, and then we break the mother. there will never be a copy 101.</p>
+        <div class="mo-stk js-stickers">
+          <span class="stk s1">★</span><span class="stk s2">★</span><span class="stk s3">a</span><span class="stk s4">★</span>
+          <span class="stk s5">37</span><span class="stk s6">b</span><span class="stk s7">★</span><span class="stk s8">100</span>
+        </div>
+        <p class="mo-drag">drag the stickers</p>
+      </div>
+      <div class="mo-b">
+        <p class="mo-blur m1">ONE HUNDRED</p>
+        <p class="mo-blur m2">THEN NOTHING</p>
+        <button class="mo-sun js-sun" type="button" data-cursor="break it" aria-label="break the mother">
+          <span class="sun-half h1"></span><span class="sun-half h2"></span>
+          <b class="sun-t"><span class="js-sun-t1">THE</span><span class="js-sun-t2">MOTHER</span></b>
+        </button>
+        <p class="mo-note js-sun-note">tuesdays, 6pm. bring earplugs. click to break it.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ 06 · THE SHELF · cover flow ═══════════ -->
+    <section class="shelf" id="shelf" data-dark>
+      <div class="sh-pill"><button class="on" type="button" data-mode="covers">Covers</button><button type="button" data-mode="spines">Spines</button></div>
+      <div class="sh-stage js-shelf" data-cursor="drag"></div>
+      <div class="sh-cap"><b class="js-sh-name">Evanescence</b><span class="js-sh-meta">evanescence · 2011 · run 037</span></div>
+      <div class="sh-ctrl"><button type="button" class="js-sh-prev" aria-label="previous">‹</button><button type="button" class="js-sh-play" aria-label="play">▶</button><button type="button" class="js-sh-next" aria-label="next">›</button><a class="js-sh-open" href="runs.html" data-cursor="open the run" aria-label="open this run">↗</a></div>
+    </section>
+
+    <!-- ═══════════ 07 · YOUR RUN · the schedule ref ═══════════ -->
+    <section class="sched" id="run">
+      <div class="sc-img slot" data-img="HOME/kelham.jpg" data-note="the plant outside: an old brick mill in kelham island under a heavy grey sky, a little overgrown"></div>
+      <div class="sc-title"><b>YOUR RECORD IS OURS :</b><h2>DEAD WAX</h2></div>
+      <ol class="sc-list js-sched">
+        <li data-x="34"><i>day 01</i>LACQUER CUT, IN ONE TAKE</li>
+        <li data-x="44"><i>day 02</i>SILVER BATH</li>
+        <li data-x="38"><i>day 03</i>THE FATHER (NICKEL)</li>
+        <li class="gap" data-x="52"></li>
+        <li data-x="42"><i>day 04</i>THE MOTHER</li>
+        <li data-x="48"><i>day 05</i>STAMPERS × 2</li>
+        <li data-x="40"><i>day 07</i>TEST PRESS #1</li>
+        <li data-x="45"><i>day 08</i>YOU LISTEN (OR CRY)</li>
+        <li class="gap" data-x="33"></li>
+        <li data-x="39"><i>day 10</i>LABELS &amp; SLEEVES</li>
+        <li data-x="27"><i>day 12</i>PRESSING 001 — 100</li>
+        <li class="gap" data-x="45"></li>
+        <li data-x="43"><i>day 13</i>DEAD WAX, ETCHED BY HAND</li>
+        <li data-x="52"><i>day 14</i>THE MOTHER BREAKS</li>
+        <li class="sub" data-x="48"><i></i>TUESDAY 6PM · BRING EARPLUGS</li>
+        <li class="gap" data-x="40"></li>
+      </ol>
+      <div class="sc-foot">
+        <a class="sc-book mag" href="press.html" data-cursor="book">book a run →</a>
+        <p><b>DEAD WAX · RUN 038</b><b>SCHEDULE</b></p>
+        <small>℗© dead wax pressing ltd. kelham island, sheffield s3.<br>one hundred copies, never one more. no reissues, no exceptions, no mother.</small>
+      </div>
+    </section>
+
+    <!-- ═══════════ 08 · ETCH · your words in the dead wax ═══════════ -->
+    <section class="etch" id="etch">
+      <div class="et-copy">
+        <p class="kick scr">the dead wax</p>
+        <h2>between the last song<br>and the label there's<br>a ring of <em>nothing.</em></h2>
+        <p>we write in it. your copy number, the run, and one line of yours, scratched by hand with a steel pen. try it.</p>
+        <form class="et-form js-etch" autocomplete="off">
+          <label for="etchIn">etch something</label>
+          <input id="etchIn" maxlength="34" placeholder="for the girl who stayed till the hammer">
+          <button class="btn btn-ink mag" type="submit" data-cursor="etch">etch it</button>
+        </form>
+      </div>
+      <div class="et-disc" data-cursor="dead wax">
+        <svg viewBox="0 0 600 600" class="js-etch-svg">
+          <defs>
+            <radialGradient id="sheen" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1a1a1a"/><stop offset="1" stop-color="#050505"/></radialGradient>
+            <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".09"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <path id="ring" d="M300,300 m-152,0 a152,152 0 1,1 304,0 a152,152 0 1,1 -304,0"/>
+            <clipPath id="lbl"><circle cx="300" cy="300" r="112"/></clipPath>
+          </defs>
+          <g class="et-spin">
+            <circle cx="300" cy="300" r="298" fill="url(#sheen)"/>
+            <g class="et-grooves"></g>
+            <circle cx="300" cy="300" r="170" fill="#0b0b0b"/>
+            <text class="et-text"><textPath href="#ring" class="js-etch-path">DW-037-A · 37/100 · </textPath></text>
+            <image href="img/covers/evanescence-2011.jpg" x="188" y="188" width="224" height="224" clip-path="url(#lbl)" preserveAspectRatio="xMidYMid slice"/>
+            <circle cx="300" cy="300" r="7" fill="#ece7dd"/>
+          </g>
+          <circle cx="300" cy="300" r="298" fill="url(#gloss)" pointer-events="none"/>
+        </svg>
+        <p class="et-num">copy <b class="js-etch-no">37</b>/100</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="ft" data-dark>
+    <div class="ft-top">
+      <div><b>visit</b><p>unit 4, cotton mill walk<br>kelham island, sheffield s3<br>tue — sat, 10 — 6</p></div>
+      <div><b>the hammer</b><p>tuesdays, 6pm<br>free, standing only<br>earplugs at the door</p></div>
+      <div><b>pages</b><p><a href="runs.html">runs</a><br><a href="press.html">press a run</a><br><a href="plant.html">the plant</a><br><a href="visit.html">visit</a></p></div>
+      <form class="ft-news js-news" autocomplete="off"><b>get told before a run</b><div><input type="email" placeholder="your@email" aria-label="email"><button type="submit" data-cursor="ok">→</button></div></form>
+    </div>
+    <p class="ft-big"><span>DEAD</span><span>WAX</span></p>
+    <div class="ft-bot">
+      <span>© 2026 dead wax pressing ltd · no reissues</span>
+      <span class="ft-sign">ghostly.grl <i>♥</i></span>
+      <span>a concept, not a real plant · covers © their owners</span>
+    </div>
+  </footer>
+
+  <!-- cursor: a little record label -->
+  <div class="cur" aria-hidden="true"><svg class="cur-disc" viewBox="0 0 40 40"><use href="#mark"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">dead wax</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
+<!--
+            _______________
+          /  ___________  \
+         /  /  _______  \  \        DEAD WAX · pressing plant
+        |  |  /  ___  \  |  |       kelham island, sheffield
+        |  |  | ( o ) |  |  |       one hundred copies.
+        |  |  \_______/  |  |       then the hammer.
+         \  \___________/  /
+          \_______________/                    /\_/\
+                                              ( -.- )  the cat sleeps on
+                                               > ^ <   the warm press.
+                                              (")_(")  don't tell anyone.
+
+   ┌─┐┬ ┬┌─┐┌─┐┌┬┐┬ ┬ ┬  ┌─┐┬─┐┬
+   │ ┬├─┤│ │└─┐ │ │ └┬┘  │ ┬├┬┘│
+   └─┘┴ ┴└─┘└─┘ ┴ ┴─┘┴ o └─┘┴└─┴─┘ ♥
+
+   DEAD WAX · there will never be a copy 101.
+-->
